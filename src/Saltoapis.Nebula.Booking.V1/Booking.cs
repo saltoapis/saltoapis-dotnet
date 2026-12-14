@@ -129,6 +129,7 @@ namespace Saltoapis.Nebula.Booking.V1 {
   #region Messages
   /// <summary>
   /// The booking object
+  ///
   /// Represents a booking resource that contains the contractual details of a stay,
   /// decoupled from the physical state of the booked asset.
   /// </summary>
@@ -2925,6 +2926,8 @@ namespace Saltoapis.Nebula.Booking.V1 {
   }
 
   /// <summary>
+  /// The booking user object
+  ///
   /// The BookingUser resource represents a user associated with a booking.
   /// </summary>
   [global::System.Diagnostics.DebuggerDisplayAttribute("{ToString(),nq}")]
