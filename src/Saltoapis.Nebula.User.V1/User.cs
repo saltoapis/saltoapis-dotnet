@@ -4869,7 +4869,9 @@ namespace Saltoapis.Nebula.User.V1 {
     public const int FilterFieldNumber = 4;
     private string filter_ = "";
     /// <summary>
-    /// A filter that chooses which users to return.
+    /// A filter that chooses which users to return. For example:
+    /// `activate_time > timestamp("2026-08-10T12:30:00Z")` selects users whose
+    /// activation time is after the specified RFC 3339 timestamp.
     /// </summary>
     [global::System.Diagnostics.DebuggerNonUserCodeAttribute]
     [global::System.CodeDom.Compiler.GeneratedCode("protoc", null)]
